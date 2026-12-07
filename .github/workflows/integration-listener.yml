@@ -44,7 +44,7 @@ jobs:
         if: always()
 
       - name: Publish CTRF Test Report
-        uses: ctrf-io/github-test-reporter@v1.4.0
+        uses: ctrf-io/github-test-reporter@v1.5.0
         with:
           report-path: ${{ env.REPORT_FILE }}
 
